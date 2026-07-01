@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Личный кабинет — РКС-Холдинг</title>
+    <meta content="Личный кабинет абонента РКС-Холдинг." name="description"/>
+    <link href="style.css" rel="stylesheet"/>
+    <style>
+        /* Центрируем профиль */
+        .dashboard-grid {
+            display: flex;
+            justify-content: center;
+        }
+        aside {
+            display: none; /* убираем пустую боковую колонку */
+        }
+        .dashboard-content {
+            max-width: 600px;   /* ограничиваем ширину для читаемости */
+            width: 100%;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a class="logo-block" href="index.html">
+                <div class="logo-icon">РКС</div>
+                <div class="logo-text">РКС-Холдинг <small>Волжские коммунальные системы</small></div>
+            </a>
+            <div class="header-actions">
+                <a aria-label="+7 (8482) 79-03-70" class="header-phone" href="tel:+78482790370">
+                    <span class="phone-icon"><svg aria-hidden="true" class="site-icon icon-phone" focusable="false" height="24" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.64a2 2 0 0 1-.45 2.11L8 9.76a16 16 0 0 0 6.24 6.24l1.29-1.29a2 2 0 0 1 2.11-.45c.86.3 1.74.51 2.64.63A2 2 0 0 1 22 16.92Z" fill="currentColor"></path></svg></span>
+                     +7 (8482) 79-03-70
+                </a>
+                <a class="account-btn" href="dashboard.html" title="Личный кабинет">
+                    <svg aria-hidden="true" class="site-icon icon-user" focusable="false" height="24" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" fill="currentColor" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path></svg>
+                </a>
+            </div>
+            <button aria-controls="site-navigation" aria-expanded="false" aria-label="Открыть меню" class="menu-toggle" type="button"><span aria-hidden="true"></span></button>
+        </div>
+    </header>
+    <nav aria-label="Основная навигация" class="nav-bar" id="site-navigation">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="guide.html">Руководство</a></li>
+                <li><a href="chart.html">График</a></li>
+                <li><a href="connection.html">Как подключиться</a></li>
+                <li><a href="contact.html">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="page">
+        <div class="container">
+            <div class="dashboard-grid">
+                <!-- aside удалён -->
+                <section class="dashboard-content">
+                    <header class="profile-header">
+                        <div class="profile-avatar"><svg aria-hidden="true" class="site-icon icon-user" focusable="false" height="24" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" fill="currentColor" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path></svg></div>
+                        <div>
+                            <h2>Алексеев Михаил Владимирович</h2>
+                            <p>Лицевой счёт: 847291063</p>
+                        </div>
+                    </header>
+                    <h3 class="dashboard-section-title">Последние заявки</h3>
+                    <div class="table-wrapper">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">№</th>
+                                    <th scope="col">Услуга</th>
+                                    <th scope="col">Дата</th>
+                                    <th scope="col">Статус</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>2847</td>
+                                    <td>Аренда экскаватора JCB</td>
+                                    <td>15.05.2026</td>
+                                    <td><span class="status status--done">Выполнена</span></td>
+                                </tr>
+                                <tr>
+                                    <td>2901</td>
+                                    <td>Доставка воды, 3 бутыли</td>
+                                    <td>22.06.2026</td>
+                                    <td><span class="status status--progress">В работе</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>О компании</h3>
+                    <ul class="footer-links">
+                        <li><a href="history.html">История</a></li>
+                        <li><a href="guide.html">Руководство</a></li>
+                        <li><a href="licenses.html">Лицензии</a></li>
+                        <li><a href="vacancies.html">Вакансии</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Услуги</h3>
+                    <ul class="footer-links">
+                        <li><a href="rent.html">Аренда спецтехники</a></li>
+                        <li><a href="water-delivery.html">Доставка воды</a></li>
+                        <li><a href="drain-cleaning.html">Промывка ливневок</a></li>
+                        <li><a href="application.html">Заявка на услугу</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Контакты</h3>
+                    <div class="footer-contact">
+                        <p><strong>Адрес:</strong> 445007, г. Тольятти, б-р 50 лет Октября, 50</p>
+                        <p><strong>Телефон:</strong> +7 (8482) 79-03-70</p>
+                        <p><strong>E-mail:</strong> info@volcomsys.ru</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2012–2026 ООО «РКС-Холдинг»</div>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
